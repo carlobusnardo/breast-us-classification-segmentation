@@ -1,0 +1,28 @@
+# Data and model weights (never committed)
+data/
+*.zip
+*.npz
+*.npy
+*.keras
+*.h5
+*.png
+!docs/figures/*.png
+*.xlsx
+*.csv
+predictions/
+results*/
+models*/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

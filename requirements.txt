@@ -1,0 +1,10 @@
+tensorflow>=2.15
+numpy
+pandas
+opencv-python
+scikit-image
+scikit-learn
+pillow
+matplotlib
+seaborn
+openpyxl
